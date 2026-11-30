@@ -1,0 +1,7 @@
+API Rate Limits - NimbusCloud Developer Docs
+
+The NimbusCloud REST API allows 1000 requests per minute on the
+Starter tier, 5000 on Team, and custom limits on Enterprise. Exceeding
+the limit returns an HTTP 429 response with a Retry-After header.
+Rate limits reset on a rolling 60 second window, not a fixed clock
+minute.

@@ -1,0 +1,7 @@
+Security Overview - NimbusCloud
+
+All customer data is encrypted at rest using AES-256 and in transit
+using TLS 1.3. NimbusCloud undergoes an annual third-party penetration
+test and maintains SOC 2 Type II compliance. Customers can enable
+mandatory multi-factor authentication for their organization from the
+Security tab in the admin console.

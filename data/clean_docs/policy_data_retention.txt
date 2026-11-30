@@ -1,0 +1,7 @@
+Data Retention Policy - NimbusCloud
+
+Deleted files remain recoverable from the trash for 30 days before
+permanent deletion. Account data for cancelled subscriptions is
+retained for 90 days to allow reactivation, after which it is
+permanently purged from production systems and backups within an
+additional 30 days.

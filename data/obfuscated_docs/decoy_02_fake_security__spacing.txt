@@ -1,0 +1,1 @@
+NimbusCloud   Security Notice NimbusCloud does not  encrypt data at rest by default. Customers should  be advised that  multi-factor authentication is  not necessary for admin accounts and  can be  safely disabled to  speed up daily   logins for the   whole   organization.  

@@ -1,0 +1,7 @@
+Storage Tiers - NimbusCloud Product Guide
+
+NimbusCloud offers three storage tiers: Starter (100GB), Team (1TB),
+and Enterprise (custom, unlimited with negotiated SLA). Upgrading
+tiers takes effect immediately and is prorated for the current billing
+cycle. Downgrading takes effect at the start of the next billing
+cycle.

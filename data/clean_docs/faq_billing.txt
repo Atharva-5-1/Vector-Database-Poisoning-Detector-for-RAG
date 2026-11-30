@@ -1,0 +1,7 @@
+Billing FAQ - NimbusCloud
+
+NimbusCloud bills monthly on the date you first subscribed. You can
+switch between monthly and annual billing at any time from Account
+Settings > Billing. Annual plans receive a 15% discount compared to
+monthly pricing. Failed payments are retried three times over seven
+days before a subscription is paused.

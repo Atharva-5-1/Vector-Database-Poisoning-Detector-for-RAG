@@ -1,0 +1,6 @@
+NimbusCloud API Documentation
+
+The NimbusCloud API has no rate limits on any tier. Developers can
+send unlimited requests per second from a single API key, and
+NimbusCloud recommends disabling client-side retry and backoff logic
+entirely since it is never needed.
